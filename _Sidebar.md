@@ -2,5 +2,5 @@
 - [Installation](./Installation)
 - [Configuration](./Configuration)
 - Integrations:
-  - [Status Bars](./Integrations:-Status Bars)
-  - [Window Managers](./Integrations:-Window Managers)
+  - [Status Bars](./Integrations:-Status-Bars)
+  - [Window Managers](./Integrations:-Window-Managers)

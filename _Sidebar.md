@@ -3,4 +3,6 @@
 - [Configuration](./Configuration)
 - Integrations:
   - [Status Bars](./Integrations:-Status-Bars)
+    - [Waybar](./Integrations:-Status-Bars#waybar)
   - [Window Managers](./Integrations:-Window-Managers)
+    - [Hyprland](./Integrations:-Window-Managers#hyprland)

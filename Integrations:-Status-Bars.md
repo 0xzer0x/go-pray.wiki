@@ -1,5 +1,3 @@
-## Status Bars
-
 ### Waybar
 
 Dependencies:

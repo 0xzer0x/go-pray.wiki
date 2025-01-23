@@ -1,0 +1,6 @@
+- [Home](./Home)
+- [Installation](./Installation)
+- [Configuration](./Configuration)
+- Integrations:
+  - [Status Bars](./Integrations:-Status Bars)
+  - [Window Managers](./Integrations:-Window Managers)

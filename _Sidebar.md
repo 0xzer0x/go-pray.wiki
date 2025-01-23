@@ -1,5 +1,4 @@
 - [Home](./Home)
-- [Installation](./Installation)
 - [Configuration](./Configuration)
 - Integrations:
   - [Status Bars](./Integrations:-Status-Bars)

@@ -4,7 +4,7 @@
     <summary>Integrations</summary>
     <ul>
         <li>
-            <a href="./integrations/Statusbars.md">Status Bars</a>
+            <a href="./integrations/Statusbars">Status Bars</a>
         </li>
     </ul>
 </details>

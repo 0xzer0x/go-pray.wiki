@@ -11,11 +11,9 @@ Add the following script to `scripts` directory in your [Waybar](https://github.
 #!/usr/bin/env bash
 set -euo pipefail
 
-# NOTE: not needed if go-pray is in your $PATH
-_GO_PRAY="$HOME/.local/bin/go-pray"
-
-_text="$("${_GO_PRAY}" next)"
-_calendar="$("${_GO_PRAY}" calendar)"
+# WARN: make sure go-pray is in your PATH
+_text="$(go-pray next)"
+_calendar="$(go-pray calendar)"
 _class="$(cut -d' ' -f1 <<<"${_text}")"
 
 jq \

@@ -1,10 +1,22 @@
+### Location (required)
+
+Defines the coordinates required for calculating prayer times. Obtain coordinates from tools like [Map Coordinates](https://www.mapcoordinates.net/en).
+
+Example:
+
+```yaml
+location:
+  lat: 30.001780
+  long: 31.290419
+```
+
 ### Calculation Settings
 
 The `calculation` section defines the method and parameters used to calculate prayer times.
 
-#### Method
+#### Method (required)
 
-Specifies the prayer times calculation method. This is a required field. Refer to [Aladhan Calculation Methods](https://aladhan.com/calculation-methods) for more details on each method.
+Specifies the prayer times calculation method. Refer to [Aladhan Calculation Methods](https://aladhan.com/calculation-methods) for more details on each method.
 
 **Available Values:**
 
@@ -84,16 +96,4 @@ Example:
 
 ```yaml
 adhan: $HOME/.local/share/qatami_takbeer.mp3
-```
-
-### Location
-
-Defines the coordinates required for calculating prayer times. Obtain coordinates from tools like [Map Coordinates](https://www.mapcoordinates.net/en).
-
-Example:
-
-```yaml
-location:
-  lat: 30.001780
-  long: 31.290419
 ```

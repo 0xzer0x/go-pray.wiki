@@ -1,3 +1,15 @@
+## File location
+
+The configuration uses YAML format and is named `config.yml`. By default, `go-pray` looks for the configuration file in the following locations:
+
+1. `$XDG_CONFIG_HOME/go-pray`
+2. `$HOME/.config/go-pray`
+3. `$HOME/.go-pray`
+
+Additionally, a custom configuration file can be specified using the `--config` option.
+
+## Syntax
+
 ### Location (required)
 
 Defines the coordinates required for calculating prayer times. Obtain coordinates from tools like [Map Coordinates](https://www.mapcoordinates.net/en).

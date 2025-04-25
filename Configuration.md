@@ -10,6 +10,21 @@ Additionally, a custom configuration file can be specified using the `--config` 
 
 ## Syntax
 
+### Language
+
+The output language.
+
+**Available Values:**
+
+- `en`: English (default)
+- `ar`: Arabic
+
+Example:
+
+```yaml
+language: ar
+```
+
 ### Location (required)
 
 Defines the coordinates required for calculating prayer times. Obtain coordinates from tools like [Map Coordinates](https://www.mapcoordinates.net/en).
@@ -47,7 +62,8 @@ Specifies the prayer times calculation method. Refer to [Aladhan Calculation Met
 Example:
 
 ```yaml
-method: EGYPT
+calculation:
+  method: EGYPT
 ```
 
 #### Custom Parameters
@@ -68,12 +84,13 @@ This subsection is required only if the `method` is set to `OTHER`. Define the c
 Example:
 
 ```yaml
-params:
-  fajr_angle: 19.5
-  isha_angle: 17.5
-  isha_interval: 60
-  madhab: SHAFI
-  high_latitude_rule: MIDDLE
+calculation:
+  params:
+    fajr_angle: 19.5
+    isha_angle: 17.5
+    isha_interval: 60
+    madhab: SHAFI
+    high_latitude_rule: MIDDLE
 ```
 
 #### Adjustment
@@ -83,9 +100,10 @@ Adjust prayer times by adding or subtracting minutes from the calculated times.
 Example:
 
 ```yaml
-adjustment:
-  fajr: -5
-  dhuhr: 3
+calculation:
+  adjustment:
+    fajr: -5
+    dhuhr: 3
 ```
 
 ### Time Zone
@@ -108,4 +126,43 @@ Example:
 
 ```yaml
 adhan: $HOME/.local/share/qatami_takbeer.mp3
+```
+
+### Notification
+
+The `notificaton` section defines customizations for the prayer times notification sent at prayer time.
+
+#### Notification Icon
+
+Icon name in your current Icon theme. See predefined icons [here](https://specifications.freedesktop.org/icon-naming-spec/latest/#names).
+
+```yaml
+notification:
+  icon: dialog-information
+```
+
+#### Notification Text
+
+Prayer time notification title and body can be templated using [Go templates](https://pkg.go.dev/text/template).
+
+The following variables can be used in your template:
+
+- `PrayerName`: The current prayer name.
+- `CalendarName`: The current prayer name (changes Dhuhr to Jumuaa on Fridays).
+
+Example:
+
+```yaml
+notification:
+  title: "Prayer Times"
+  body: "It is time for {{ .CalendarName }} Prayer"
+```
+
+Can be also combined with the `language` configuration to send Arabic notifications:
+
+```yaml
+language: ar
+notification:
+  title: "مواقيت الصلاة"
+  body: "حان الآن وقت صلاة {{ .CalendarName }}"
 ```

@@ -1,5 +1,7 @@
 ### Waybar
 
+![demo.gif](https://github.com/user-attachments/assets/bcbfbdcf-d219-44f7-95b7-1647df7810d5)
+
 Dependencies:
 
 - `jq`
